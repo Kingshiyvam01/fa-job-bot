@@ -1648,5 +1648,11 @@
   "ats": "greenhouse",
   "slug": "buzzfeed",
   "query": "BuzzFeed"
+ },
+ {
+  "name": "ServiceTitan",
+  "ats": "ashby",
+  "slug": "servicetitan",
+  "query": "ServiceTitan"
  }
 ]
